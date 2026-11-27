@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Achievements | Department of Computer Applications</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .achievement-page {
+            padding: 60px 8%;
+            background: linear-gradient(135deg, #f5f7ff, #eef4ff);
+            min-height: 100vh;
+        }
+
+        .achievement-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .achievement-title h1 {
+            font-size: 42px;
+            color: #123b70;
+            margin-bottom: 10px;
+        }
+
+        .achievement-title p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .achievement-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .achievement-card {
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+            transition: 0.4s;
+            border-top: 5px solid #123b70;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+        }
+
+        .achievement-icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .achievement-card h2 {
+            color: #123b70;
+            margin-bottom: 15px;
+            font-size: 23px;
+        }
+
+        .achievement-card p {
+            color: #555;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .achievement-card ul {
+            padding-left: 20px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .achievement-card li {
+            margin-bottom: 8px;
+        }
+
+        .stats {
+            margin-top: 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .stat-box {
+            background: #123b70;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 18px;
+            transition: 0.4s;
+        }
+
+        .stat-box:hover {
+            transform: scale(1.05);
+        }
+
+        .stat-box h2 {
+            font-size: 40px;
+            margin: 0;
+        }
+
+        .stat-box p {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .alumni-section {
+            margin-top: 70px;
+        }
+
+        .alumni-section h2 {
+            text-align: center;
+            color: #123b70;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .alumni-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .alumni-card {
+            background: white;
+            border-radius: 18px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+            transition: 0.4s;
+        }
+
+        .alumni-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .alumni-card img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            border: 5px solid #e7efff;
+        }
+
+        .alumni-card h3 {
+            color: #123b70;
+            margin-bottom: 8px;
+        }
+
+        .alumni-card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .achievement-note {
+            margin-top: 50px;
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .achievement-note h2 {
+            color: #123b70;
+            margin-bottom: 15px;
+        }
+
+        .achievement-note p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        @media(max-width: 600px) {
+            .achievement-title h1 {
+                font-size: 30px;
+            }
+
+            .achievement-page {
+                padding: 40px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">
+            Department of Computer Applications
+        </div>
+
+        <ul type="circle">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="Reasearch.html">Research</a></li>
+            <li><a href="Publications.html">Publications</a></li>
+            <li><a href="achievements.html" class="active">Achievements</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- ACHIEVEMENTS -->
+    <section class="achievement-page">
+
+        <div class="achievement-title">
+            <h1>Department Achievements</h1>
+            <p>
+                Department of Computer Applications – Vignan's Foundation
+                for Science, Technology and Research
+            </p>
+        </div>
+
+
+        <!-- ACHIEVEMENT CARDS -->
+        <div class="achievement-grid">
+
+            <!-- Academic -->
+            <div class="achievement-card">
+                <div class="achievement-icon">🎓</div>
+
+                <h2>Academic Excellence</h2>
+
+                <p>
+                    The Department of Computer Applications has maintained
+                    strong academic performance. The Success Index increased
+                    from 91% in 2021–22 to 96% in 2023–24, demonstrating the
+                    department's commitment to academic quality and student
+                    success.
+                </p>
+            </div>
+
+
+            <!-- Placement -->
+            <div class="achievement-card">
+                <div class="achievement-icon">💼</div>
+
+                <h2>Placement Success</h2>
+
+                <p>
+                    The department has achieved strong placement outcomes.
+                    The Placement Index improved from 85% in 2021–22 to
+                    98% in 2023–24.
+                </p>
+
+                <p>
+                    Students are prepared for careers in leading technology
+                    companies through technical training, internships,
+                    workshops, aptitude preparation and mock interviews.
+                </p>
+            </div>
+
+
+            <!-- Research -->
+            <div class="achievement-card">
+                <div class="achievement-icon">🔬</div>
+
+                <h2>Research & Innovation</h2>
+
+                <p>
+                    The department promotes research and innovation in
+                    emerging areas of computing.
+                </p>
+
+                <ul>
+                    <li>Artificial Intelligence</li>
+                    <li>Data Science</li>
+                    <li>Machine Learning</li>
+                    <li>Cybersecurity</li>
+                    <li>Cloud Computing</li>
+                    <li>Big Data Analytics</li>
+                </ul>
+            </div>
+
+
+            <!-- Industry -->
+            <div class="achievement-card">
+                <div class="achievement-icon">🤝</div>
+
+                <h2>Industry Exposure</h2>
+
+                <p>
+                    Students receive industry exposure through workshops,
+                    seminars, internships, coding activities, projects and
+                    industry-oriented learning.
+                </p>
+            </div>
+
+
+            <!-- Entrepreneurship -->
+            <div class="achievement-card">
+                <div class="achievement-icon">🚀</div>
+
+                <h2>Entrepreneurship</h2>
+
+                <p>
+                    The department encourages students to develop an
+                    entrepreneurial mindset and transform innovative ideas
+                    into technology-based solutions.
+                </p>
+
+                <ul>
+                    <li>Startup ecosystem support</li>
+                    <li>Incubation opportunities</li>
+                    <li>Business planning workshops</li>
+                    <li>Pitching and funding guidance</li>
+                    <li>Industry and alumni mentoring</li>
+                </ul>
+            </div>
+
+
+            <!-- Career -->
+            <div class="achievement-card">
+                <div class="achievement-icon">🌟</div>
+
+                <h2>Career Development</h2>
+
+                <p>
+                    Graduates develop skills for careers such as Software
+                    Developer, Business Analyst, Data Scientist, Cybersecurity
+                    Analyst, Cloud Engineer and Web/App Developer.
+                </p>
+            </div>
+
+
+            <!-- Higher Education -->
+            <div class="achievement-card">
+                <div class="achievement-icon">📚</div>
+
+                <h2>Higher Education</h2>
+
+                <p>
+                    The department supports students who wish to continue
+                    their education through postgraduate studies, research
+                    programmes and Ph.D. opportunities in India and abroad.
+                </p>
+            </div>
+
+
+            <!-- Practical Learning -->
+            <div class="achievement-card">
+                <div class="achievement-icon">💻</div>
+
+                <h2>Practical Learning</h2>
+
+                <p>
+                    Project-based learning, coding labs, mini projects,
+                    capstone projects, internships and hackathons help
+                    students develop practical technical skills.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+        <div class="stats">
+
+            <div class="stat-box">
+                <h2>96%</h2>
+                <p>Success Index – 2023-24</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>98%</h2>
+                <p>Placement Index – 2023-24</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>80%+</h2>
+                <p>Placement stated by the department</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>3</h2>
+                <p>BCA, MCA & Ph.D. Programmes</p>
+            </div>
+
+        </div>
+
+
+        <!-- ALUMNI -->
+        <div class="alumni-section">
+
+            <h2>Alumni Hall of Fame</h2>
+
+            <div class="alumni-grid">
+
+                <div class="alumni-card">
+
+                    <img src="https://vignan.ac.in/newvignan/departments/dep_assets/ca/calumni1.jpg"
+                         alt="D. Parvathi">
+
+                    <h3>D. Parvathi</h3>
+
+                    <p>
+                        Academic Topper & Young Entrepreneur
+                    </p>
+
+                </div>
+
+
+                <div class="alumni-card">
+
+                    <img src="https://vignan.ac.in/newvignan/departments/dep_assets/ca/calumni3.jpeg"
+                         alt="CH. Akhil">
+
+                    <h3>CH. Akhil</h3>
+
+                    <p>
+                        EDU GLOBAL OVERSEAS, Elite Park
+                    </p>
+
+                </div>
+
+
+                <div class="alumni-card">
+
+                    <div style="font-size:80px; margin:30px 0;">
+                        👩‍🏫
+                    </div>
+
+                    <h3>Dr. K. Gayathri</h3>
+
+                    <p>
+                        Assistant Professor, VFSTR
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- NBA -->
+        <div class="achievement-note">
+
+            <h2>NBA Recognition</h2>
+
+            <p>
+                The official Vignan department page displays NBA Recognition
+                documents for the periods 2020–23, 2023–26 and 2026–28.
+                This reflects the department's continued focus on academic
+                quality and accreditation.
+            </p>
+
+        </div>
+
+
+        <!-- FINAL -->
+        <div class="achievement-note">
+
+            <h2>Department's Commitment to Excellence</h2>
+
+            <p>
+                The Department of Computer Applications focuses on academic
+                excellence, practical learning, research, innovation,
+                industry exposure, entrepreneurship and career development.
+                Through modern computing facilities, experienced faculty,
+                projects, internships and emerging technologies, the
+                department prepares students for the rapidly changing
+                technology industry.
+            </p>
+
+        </div>
+
+    </section>
+
+
+</body>
+</html>
+```

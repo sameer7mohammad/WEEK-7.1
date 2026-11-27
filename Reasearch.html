@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Research | Department of Computer Applications</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Research Page */
+
+        .research-hero {
+            background: linear-gradient(135deg, #172554, #2563eb);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .research-hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .research-hero p {
+            font-size: 18px;
+            max-width: 850px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .research-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 50px auto;
+        }
+
+        .research-intro {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .research-intro h2 {
+            font-size: 32px;
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .research-intro p {
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .research-card {
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+            border-top: 5px solid #2563eb;
+            transition: 0.4s ease;
+        }
+
+        .research-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+        }
+
+        .research-icon {
+            width: 60px;
+            height: 60px;
+            background: #dbeafe;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .research-card h3 {
+            color: #172554;
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .designation {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .research-card ul {
+            padding-left: 20px;
+        }
+
+        .research-card li {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+
+        .area-section {
+            margin-top: 65px;
+        }
+
+        .area-section h2 {
+            text-align: center;
+            color: #172554;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .area-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .area-box {
+            padding: 25px;
+            text-align: center;
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .area-box:hover {
+            transform: scale(1.04);
+        }
+
+        .area-box span {
+            font-size: 35px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .area-box h3 {
+            color: #172554;
+            margin-bottom: 8px;
+        }
+
+        .area-box p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .research-focus {
+            margin-top: 60px;
+            background: #172554;
+            color: white;
+            padding: 45px;
+            border-radius: 20px;
+        }
+
+        .research-focus h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .research-focus p {
+            text-align: center;
+            line-height: 1.8;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        @media (max-width: 600px) {
+
+            .research-hero h1 {
+                font-size: 30px;
+            }
+
+            .research-hero p {
+                font-size: 16px;
+            }
+
+            .research-intro h2,
+            .area-section h2 {
+                font-size: 25px;
+            }
+
+            .research-focus {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body> 
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">
+            Department of Computer Applications
+        </div>
+
+        <ul type="circle">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="Reasearch.html">Research</a></li>
+            <li><a href="Publications.html">Publications</a></li>
+            <li><a href="achievements.html" class="active">Achievements</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="research-hero">
+
+        <h1>Research & Innovation</h1>
+
+        <p>
+            Department of Computer Applications
+            <br>
+            Vignan's Foundation for Science, Technology and Research
+        </p>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <div class="research-container">
+
+        <!-- INTRODUCTION -->
+
+        <section class="research-intro">
+
+            <h2>Research at Computer Applications</h2>
+
+            <p>
+                The Department of Computer Applications promotes research,
+                innovation and technology-driven problem solving. Faculty and
+                students work in emerging areas such as Artificial Intelligence,
+                Machine Learning, Deep Learning, Cloud Computing, Cybersecurity,
+                Data Mining, Computer Vision, Natural Language Processing and
+                Quantum Computing.
+            </p>
+
+        </section>
+
+
+        <!-- FACULTY RESEARCH -->
+
+        <div class="research-grid">
+
+
+            <!-- 1 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">🤖</div>
+
+                <h3>Dr. N. Veeranjaneyulu</h3>
+
+                <div class="designation">
+                    Professor & HoD
+                </div>
+
+                <ul>
+                    <li>Machine Learning</li>
+                    <li>Medical Image Analysis</li>
+                </ul>
+
+            </div>
+
+
+            <!-- 2 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">☁️</div>
+
+                <h3>Dr. Kurra Santhi Sri</h3>
+
+                <div class="designation">
+                    Professor
+                </div>
+
+                <ul>
+                    <li>Cloud Computing</li>
+                    <li>Network Security</li>
+                </ul>
+
+            </div>
+
+
+            <!-- 3 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">📊</div>
+
+                <h3>Dr. R. S. Padma Priya</h3>
+
+                <div class="designation">
+                    Associate Professor
+                </div>
+
+                <ul>
+                    <li>Data Mining</li>
+                    <li>Machine Learning</li>
+                    <li>Deep Learning</li>
+                </ul>
+
+            </div>
+
+
+            <!-- 4 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">⚛️</div>
+
+                <h3>Mr. Irfan Sayyad</h3>
+
+                <div class="designation">
+                    Assistant Professor
+                </div>
+
+                <ul>
+                    <li>Machine Learning</li>
+                    <li>Deep Learning</li>
+                    <li>Quantum Computing</li>
+                </ul>
+
+            </div>
+
+
+            <!-- 5 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">🎓</div>
+
+                <h3>Ms. Kota Lakshmi Thanuja</h3>
+
+                <div class="designation">
+                    Assistant Professor
+                </div>
+
+                <p>
+                    Faculty member of the Department of Computer Applications.
+                    Research specialization is not displayed on the current
+                    official department faculty listing.
+                </p>
+
+            </div>
+
+
+            <!-- 6 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">💻</div>
+
+                <h3>Mrs. R. Naga Sirisha</h3>
+
+                <div class="designation">
+                    Assistant Professor
+                </div>
+
+                <p>
+                    Faculty member of the Department of Computer Applications.
+                    Research specialization is not displayed on the current
+                    official department faculty listing.
+                </p>
+
+            </div>
+
+
+            <!-- 7 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">🗣️</div>
+
+                <h3>Mrs. R. Swathika</h3>
+
+                <div class="designation">
+                    Assistant Professor
+                </div>
+
+                <ul>
+                    <li>Speech Recognition</li>
+                    <li>Natural Language Processing (NLP)</li>
+                </ul>
+
+            </div>
+
+
+            <!-- 8 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">🔐</div>
+
+                <h3>Mr. Raghavendra Murali</h3>
+
+                <div class="designation">
+                    Assistant Professor
+                </div>
+
+                <ul>
+                    <li>Networks & Security</li>
+                    <li>Machine Learning</li>
+                </ul>
+
+            </div>
+
+
+            <!-- 9 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">👁️</div>
+
+                <h3>Mr. Rahul P</h3>
+
+                <div class="designation">
+                    Assistant Professor
+                </div>
+
+                <ul>
+                    <li>Deep Learning</li>
+                    <li>Machine Learning</li>
+                    <li>Computer Vision</li>
+                </ul>
+
+            </div>
+
+
+            <!-- 10 -->
+
+            <div class="research-card">
+
+                <div class="research-icon">🗄️</div>
+
+                <h3>Ms. Tallam Sri Vyshnavi</h3>
+
+                <div class="designation">
+                    Assistant Professor
+                </div>
+
+                <ul>
+                    <li>Database Systems</li>
+                    <li>Machine Learning</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- MAJOR RESEARCH AREAS -->
+
+        <section class="area-section">
+
+            <h2>Major Research Areas</h2>
+
+            <div class="area-grid">
+
+
+                <div class="area-box">
+                    <span>🤖</span>
+                    <h3>Artificial Intelligence</h3>
+                    <p>
+                        Intelligent systems and AI-based applications.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>🧠</span>
+                    <h3>Machine Learning</h3>
+                    <p>
+                        Predictive models, classification and intelligent
+                        decision-making systems.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>🔬</span>
+                    <h3>Deep Learning</h3>
+                    <p>
+                        Neural networks, image analysis and advanced learning
+                        models.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>☁️</span>
+                    <h3>Cloud Computing</h3>
+                    <p>
+                        Cloud platforms, services and scalable computing.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>🔐</span>
+                    <h3>Cybersecurity</h3>
+                    <p>
+                        Network security and protection of digital systems.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>📊</span>
+                    <h3>Data Mining</h3>
+                    <p>
+                        Discovering useful patterns and knowledge from data.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>👁️</span>
+                    <h3>Computer Vision</h3>
+                    <p>
+                        Image understanding and intelligent visual systems.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>🗣️</span>
+                    <h3>NLP</h3>
+                    <p>
+                        Natural Language Processing and speech technologies.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>⚛️</span>
+                    <h3>Quantum Computing</h3>
+                    <p>
+                        Emerging quantum technologies and computational models.
+                    </p>
+                </div>
+
+
+                <div class="area-box">
+                    <span>🗄️</span>
+                    <h3>Database Systems</h3>
+                    <p>
+                        Database management, storage and information systems.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESEARCH FOCUS -->
+
+        <section class="research-focus">
+
+            <h2>Research & Innovation Focus</h2>
+
+            <p>
+                The department encourages research-driven learning through
+                faculty mentorship, guided research projects, access to
+                computing resources, research methodology workshops and
+                opportunities to present research at academic forums.
+                Students are encouraged to explore emerging technologies and
+                develop innovative solutions for real-world problems.
+            </p>
+
+        </section>
+
+    </div>
+
+
+</body>
+
+</html>
+```

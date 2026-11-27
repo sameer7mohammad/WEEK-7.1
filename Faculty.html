@@ -1,0 +1,2576 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Faculty | Department of Computer Applications</title>
+
+
+<style>
+
+/* =========================
+   BASIC RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+    background:#f5f7fb;
+
+    color:#222;
+
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:#071b33;
+
+    box-shadow:
+    0 3px 20px
+    rgba(0,0,0,.25);
+
+}
+
+
+.navbar{
+
+    max-width:1250px;
+
+    margin:auto;
+
+    padding:16px 25px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+
+.logo{
+
+    color:white;
+
+    font-size:21px;
+
+    font-weight:bold;
+
+}
+
+
+.logo span{
+
+    color:#f5b400;
+
+}
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:20px;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+
+nav a:hover{
+
+    color:#f5b400;
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    margin-top:65px;
+
+    min-height:430px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+    background:
+
+    linear-gradient(
+        rgba(4,20,40,.82),
+        rgba(4,20,40,.90)
+    ),
+
+    url(
+    "https://vignan.ac.in/newvignan/departments/dep_assets/CA/caresearchhome.jpg"
+    );
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+.hero-content{
+
+    color:white;
+
+    max-width:900px;
+
+    animation:fadeUp 1s ease;
+
+}
+
+
+.hero h1{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+}
+
+
+.hero h1 span{
+
+    color:#f5b400;
+
+}
+
+
+.hero p{
+
+    font-size:18px;
+
+    line-height:1.7;
+
+}
+
+
+/* =========================
+   PAGE INTRO
+========================= */
+
+.intro{
+
+    background:white;
+
+    padding:70px 7%;
+
+    text-align:center;
+
+}
+
+
+.intro h2{
+
+    font-size:35px;
+
+    color:#071b33;
+
+    margin-bottom:15px;
+
+}
+
+
+.intro p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-container{
+
+    max-width:650px;
+
+    margin:0 auto 45px;
+
+}
+
+
+.search-container input{
+
+    width:100%;
+
+    padding:17px 22px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:35px;
+
+    font-size:16px;
+
+    box-shadow:
+    0 5px 20px
+    rgba(0,0,0,.12);
+
+}
+
+
+/* =========================
+   FACULTY SECTION
+========================= */
+
+.faculty-section{
+
+    padding:80px 7%;
+
+    background:#f5f7fb;
+
+}
+
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+}
+
+
+.section-title h2{
+
+    font-size:38px;
+
+    color:#071b33;
+
+}
+
+
+.section-title p{
+
+    color:#666;
+
+    margin-top:10px;
+
+}
+
+
+/* =========================
+   FACULTY GRID
+========================= */
+
+.faculty-grid{
+
+    max-width:1250px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+/* =========================
+   FACULTY CARD
+========================= */
+
+.faculty-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 8px 25px
+    rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    animation:fadeUp .8s ease;
+
+}
+
+
+.faculty-card:hover{
+
+    transform:
+    translateY(-12px);
+
+    box-shadow:
+    0 20px 40px
+    rgba(0,0,0,.17);
+
+}
+
+
+/* =========================
+   PHOTO
+========================= */
+
+.faculty-photo{
+
+    height:300px;
+
+    background:#e5eaf0;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+.faculty-photo img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+
+.faculty-card:hover
+.faculty-photo img{
+
+    transform:scale(1.06);
+
+}
+
+
+/* =========================
+   FACULTY INFO
+========================= */
+
+.faculty-info{
+
+    padding:25px;
+
+}
+
+
+.faculty-info h3{
+
+    color:#071b33;
+
+    font-size:20px;
+
+    margin-bottom:8px;
+
+}
+
+
+.designation{
+
+    color:#d59d00;
+
+    font-weight:bold;
+
+    font-size:13px;
+
+    margin-bottom:18px;
+
+}
+
+
+.research-title{
+
+    font-weight:bold;
+
+    color:#071b33;
+
+    margin-bottom:5px;
+
+}
+
+
+.research{
+
+    color:#666;
+
+    line-height:1.6;
+
+    min-height:60px;
+
+}
+
+
+/* =========================
+   CLUSTER
+========================= */
+
+.cluster{
+
+    display:inline-block;
+
+    background:#eef3f8;
+
+    color:#071b33;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    margin-top:12px;
+
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.profile-btn{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    padding:12px;
+
+    border-radius:25px;
+
+    background:#071b33;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.profile-btn:hover{
+
+    background:#f5b400;
+
+    color:#111;
+
+}
+
+
+/* =========================
+   RESEARCH AREAS
+========================= */
+
+.research-section{
+
+    background:#071b33;
+
+    padding:80px 7%;
+
+}
+
+
+.research-section
+.section-title h2{
+
+    color:white;
+
+}
+
+
+.research-grid{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+
+.research-box{
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    background:
+    rgba(255,255,255,.06);
+
+    border:
+    1px solid
+    rgba(255,255,255,.12);
+
+    transition:.3s;
+
+}
+
+
+.research-box:hover{
+
+    transform:
+    translateY(-8px);
+
+    background:
+    rgba(245,180,0,.12);
+
+}
+
+
+.research-box .icon{
+
+    font-size:40px;
+
+    margin-bottom:15px;
+
+}
+
+
+.research-box h3{
+
+    color:#f5b400;
+
+    margin-bottom:10px;
+
+}
+
+
+.research-box p{
+
+    color:#ddd;
+
+    line-height:1.5;
+
+}
+
+
+/* =========================
+   MODAL
+========================= */
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:3000;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+    rgba(0,0,0,.8);
+
+    padding:50px 20px;
+
+    overflow:auto;
+
+}
+
+
+.modal-content{
+
+    max-width:750px;
+
+    margin:auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    position:relative;
+
+    animation:zoom .3s ease;
+
+}
+
+
+.modal-photo{
+
+    width:130px;
+
+    height:130px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    display:block;
+
+    margin:0 auto 20px;
+
+    border:5px solid #f5b400;
+
+}
+
+
+.modal-content h2{
+
+    text-align:center;
+
+    color:#071b33;
+
+    margin-bottom:10px;
+
+}
+
+
+.modal-designation{
+
+    text-align:center;
+
+    color:#d59d00;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+
+.modal-content h3{
+
+    color:#071b33;
+
+    margin-top:20px;
+
+    margin-bottom:8px;
+
+}
+
+
+.modal-content p{
+
+    color:#666;
+
+    line-height:1.7;
+
+}
+
+
+.close{
+
+    position:absolute;
+
+    right:20px;
+
+    top:12px;
+
+    font-size:32px;
+
+    cursor:pointer;
+
+    color:#222;
+
+}
+
+
+.close:hover{
+
+    color:#d59d00;
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background:#030d1b;
+
+    color:#aaa;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+
+footer span{
+
+    color:#f5b400;
+
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+}
+
+
+@keyframes zoom{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:950px){
+
+    .faculty-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+
+    .research-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+}
+
+
+@media(max-width:650px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:12px;
+
+    }
+
+
+    nav a{
+
+        margin:0 5px;
+
+        font-size:11px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:35px;
+
+    }
+
+
+    .faculty-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .research-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ==================================================
+     NAVBAR
+================================================== -->
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+
+VFSTR <span>CA</span>
+
+</div>
+
+
+<nav>
+
+<a href="index.html">
+Home
+</a>
+
+<a href="index.html#about">
+About
+</a>
+
+<a href="#faculty">
+Faculty
+</a>
+
+<a href="index.html#research">
+Research
+</a>
+
+<a href="index.html#publications">
+Publications
+</a>
+
+<a href="index.html#achievements">
+Achievements
+</a>
+
+<a href="index.html#contact">
+Contact
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+<!-- ==================================================
+     HERO
+================================================== -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+Our
+<span>Faculty</span>
+
+</h1>
+
+
+<p>
+
+Department of Computer Applications
+
+</p>
+
+
+<p>
+
+Vignan's Foundation for Science,
+Technology and Research
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     INTRO
+================================================== -->
+
+<section class="intro">
+
+<h2>
+
+Department Faculty
+
+</h2>
+
+
+<p>
+
+Meet the faculty members of the Department of
+Computer Applications. The faculty work in areas
+including Machine Learning, Deep Learning,
+Cloud Computing, Network Security, Data Mining,
+Computer Vision, NLP, Database Systems and
+other emerging technologies.
+
+</p>
+
+</section>
+
+
+
+<!-- ==================================================
+     FACULTY
+================================================== -->
+
+<section class="faculty-section"
+id="faculty">
+
+
+<div class="section-title">
+
+<h2>
+
+Faculty Profiles
+
+</h2>
+
+
+<p>
+
+Faculty profiles, designations and research interests
+
+</p>
+
+</div>
+
+
+
+<!-- SEARCH -->
+
+<div class="search-container">
+
+<input
+
+type="text"
+
+id="facultySearch"
+
+placeholder="🔍 Search faculty by name or research area..."
+
+>
+
+</div>
+
+
+
+<div class="faculty-grid"
+id="facultyGrid">
+
+
+
+<!-- ==================================================
+     FACULTY 1
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/213/profilepic213.webp"
+
+alt="Dr N Veeranjaneyulu"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Dr. N. Veeranjaneyulu
+
+</h3>
+
+
+<div class="designation">
+
+PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Machine Learning,
+Medical Image Analysis
+
+</p>
+
+
+<span class="cluster">
+
+Machine Learning
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(1)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 2
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/309/profilepic309.JPG"
+
+alt="Dr Kurra Santhi Sri"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Dr. Kurra Santhi Sri
+
+</h3>
+
+
+<div class="designation">
+
+PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Cloud Computing,
+Network Security
+
+</p>
+
+
+<span class="cluster">
+
+Networks & Security
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(2)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 3
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/2811/profilepic2811.png"
+
+alt="Dr R S Padma Priya"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Dr. R. S. Padma Priya
+
+</h3>
+
+
+<div class="designation">
+
+ASSOCIATE PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Data Mining,
+Machine Learning,
+Deep Learning
+
+</p>
+
+
+<span class="cluster">
+
+Deep Learning
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(3)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 4
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/30669/profilepic30669.jpg"
+
+alt="Mr Irfan Sayyad"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Mr. Irfan Sayyad
+
+</h3>
+
+
+<div class="designation">
+
+ASSISTANT PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Machine Learning,
+Deep Learning,
+Quantum Computing
+
+</p>
+
+
+<span class="cluster">
+
+Machine Learning
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(4)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 5
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/30666/profilepic30666.JPG"
+
+alt="Ms Kota Lakshmi Thanuja"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Ms. Kota Lakshmi Thanuja
+
+</h3>
+
+
+<div class="designation">
+
+ASSISTANT PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Area
+
+</div>
+
+
+<p class="research">
+
+Networks & Security
+
+</p>
+
+
+<span class="cluster">
+
+Networks & Security
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(5)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 6
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/30651/profilepic30651.JPG"
+
+alt="Mrs R Naga Sirisha"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Mrs. R. Naga Sirisha
+
+</h3>
+
+
+<div class="designation">
+
+ASSISTANT PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Area
+
+</div>
+
+
+<p class="research">
+
+Image Processing
+
+</p>
+
+
+<span class="cluster">
+
+Image Processing
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(6)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 7
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/03054/profilepic03054.JPG"
+
+alt="Mrs R Swathika"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Mrs. R. Swathika
+
+</h3>
+
+
+<div class="designation">
+
+ASSISTANT PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Speech Recognition,
+Natural Language Processing
+
+</p>
+
+
+<span class="cluster">
+
+NLP
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(7)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 8
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/30670/profilepic30670.jpg"
+
+alt="Mr Raghavendra Murali"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Mr. Raghavendra Murali
+
+</h3>
+
+
+<div class="designation">
+
+ASSISTANT PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Networks & Security,
+Machine Learning
+
+</p>
+
+
+<span class="cluster">
+
+Networks & Security
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(8)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 9
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/30671/profilepic30671.jpg"
+
+alt="Mr Rahul P"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Mr. Rahul P
+
+</h3>
+
+
+<div class="designation">
+
+ASSISTANT PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Deep Learning,
+Machine Learning,
+Computer Vision
+
+</p>
+
+
+<span class="cluster">
+
+Deep Learning
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(9)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FACULTY 10
+================================================== -->
+
+<div class="faculty-card">
+
+<div class="faculty-photo">
+
+<img
+
+src="https://vignan.ac.in/Facultyprofiles/uploads/30667/profilepic30667.jpg"
+
+alt="Ms Tallam Sri Vyshnavi"
+
+>
+
+</div>
+
+
+<div class="faculty-info">
+
+<h3>
+
+Ms. Tallam Sri Vyshnavi
+
+</h3>
+
+
+<div class="designation">
+
+ASSISTANT PROFESSOR (CA)
+
+</div>
+
+
+<div class="research-title">
+
+Research Interests
+
+</div>
+
+
+<p class="research">
+
+Database System,
+Machine Learning
+
+</p>
+
+
+<span class="cluster">
+
+Machine Learning
+
+</span>
+
+
+<div
+
+class="profile-btn"
+
+onclick="showProfile(10)"
+
+>
+
+View Full Profile
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     RESEARCH AREAS
+================================================== -->
+
+<section class="research-section">
+
+
+<div class="section-title">
+
+<h2>
+
+Faculty Research Areas
+
+</h2>
+
+
+<p>
+
+Major research areas represented by the department
+
+</p>
+
+</div>
+
+
+
+<div class="research-grid">
+
+
+<div class="research-box">
+
+<div class="icon">
+
+🤖
+
+</div>
+
+<h3>
+
+Machine Learning
+
+</h3>
+
+<p>
+
+Machine learning,
+predictive models and
+intelligent applications.
+
+</p>
+
+</div>
+
+
+
+<div class="research-box">
+
+<div class="icon">
+
+🧠
+
+</div>
+
+<h3>
+
+Deep Learning
+
+</h3>
+
+<p>
+
+Deep neural networks,
+computer vision and
+intelligent systems.
+
+</p>
+
+</div>
+
+
+
+<div class="research-box">
+
+<div class="icon">
+
+🔐
+
+</div>
+
+<h3>
+
+Network Security
+
+</h3>
+
+<p>
+
+Cybersecurity,
+network protection and
+secure computing.
+
+</p>
+
+</div>
+
+
+
+<div class="research-box">
+
+<div class="icon">
+
+☁️
+
+</div>
+
+<h3>
+
+Cloud Computing
+
+</h3>
+
+<p>
+
+Cloud technologies,
+distributed systems and
+cloud security.
+
+</p>
+
+</div>
+
+
+
+<div class="research-box">
+
+<div class="icon">
+
+👁️
+
+</div>
+
+<h3>
+
+Image Processing
+
+</h3>
+
+<p>
+
+Image analysis,
+recognition and
+computer vision.
+
+</p>
+
+</div>
+
+
+
+<div class="research-box">
+
+<div class="icon">
+
+💬
+
+</div>
+
+<h3>
+
+NLP
+
+</h3>
+
+<p>
+
+Natural Language
+Processing and
+speech recognition.
+
+</p>
+
+</div>
+
+
+
+<div class="research-box">
+
+<div class="icon">
+
+📊
+
+</div>
+
+<h3>
+
+Data Mining
+
+</h3>
+
+<p>
+
+Data mining,
+analytics and
+knowledge discovery.
+
+</p>
+
+</div>
+
+
+
+<div class="research-box">
+
+<div class="icon">
+
+⚛️
+
+</div>
+
+<h3>
+
+Quantum Computing
+
+</h3>
+
+<p>
+
+Emerging quantum
+computing technologies
+and applications.
+
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     MODAL
+================================================== -->
+
+<div class="modal"
+id="profileModal">
+
+
+<div class="modal-content">
+
+
+<span
+class="close"
+onclick="closeProfile()">
+
+&times;
+
+</span>
+
+
+<img
+id="modalPhoto"
+class="modal-photo"
+src=""
+alt="Faculty Photo"
+>
+
+
+<h2 id="modalName"></h2>
+
+
+<div
+class="modal-designation"
+id="modalDesignation">
+</div>
+
+
+<h3>
+
+Research Interests
+
+</h3>
+
+
+<p id="modalResearch"></p>
+
+
+
+<h3>
+
+Research Cluster
+
+</h3>
+
+
+<p id="modalCluster"></p>
+
+
+
+<h3>
+
+Department Information
+
+</h3>
+
+
+<p id="modalInfo"></p>
+
+
+</div>
+
+</div>
+
+
+
+<!-- ==================================================
+     FOOTER
+================================================== -->
+
+<footer>
+
+<p>
+
+© 2026
+
+<span>
+Department of Computer Applications
+</span>
+
+</p>
+
+
+<p>
+
+Vignan's Foundation for Science,
+Technology and Research
+
+</p>
+
+</footer>
+
+
+
+<!-- ==================================================
+     JAVASCRIPT
+================================================== -->
+
+<script>
+
+
+/* =========================================
+   FACULTY DATA
+========================================= */
+
+
+const faculty = {
+
+
+1:{
+
+name:
+"Dr. N. Veeranjaneyulu",
+
+designation:
+"Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/213/profilepic213.webp",
+
+research:
+"Machine Learning, Medical Image Analysis",
+
+cluster:
+"Machine Learning",
+
+info:
+"Faculty member of the Department of Computer Applications. The official department faculty page lists Machine Learning and Medical Image Analysis as research interests."
+
+},
+
+
+
+2:{
+
+name:
+"Dr. Kurra Santhi Sri",
+
+designation:
+"Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/309/profilepic309.JPG",
+
+research:
+"Cloud Computing, Network Security",
+
+cluster:
+"Networks & Security",
+
+info:
+"Faculty member of the Department of Computer Applications. The official research page associates the faculty member with Networks & Security research."
+
+},
+
+
+
+3:{
+
+name:
+"Dr. R. S. Padma Priya",
+
+designation:
+"Associate Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/2811/profilepic2811.png",
+
+research:
+"Data Mining, Machine Learning, Deep Learning",
+
+cluster:
+"Deep Learning",
+
+info:
+"Faculty member of the Department of Computer Applications. The official research information associates the faculty member with Deep Learning research."
+
+},
+
+
+
+4:{
+
+name:
+"Mr. Irfan Sayyad",
+
+designation:
+"Assistant Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/30669/profilepic30669.jpg",
+
+research:
+"Machine Learning, Deep Learning, Quantum Computing",
+
+cluster:
+"Machine Learning",
+
+info:
+"Faculty member of the Department of Computer Applications with research interests in emerging computing technologies."
+
+},
+
+
+
+5:{
+
+name:
+"Ms. Kota Lakshmi Thanuja",
+
+designation:
+"Assistant Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/30666/profilepic30666.JPG",
+
+research:
+"Networks & Security",
+
+cluster:
+"Networks & Security",
+
+info:
+"Faculty member of the Department of Computer Applications and associated with the Networks & Security research area."
+
+},
+
+
+
+6:{
+
+name:
+"Mrs. R. Naga Sirisha",
+
+designation:
+"Assistant Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/30651/profilepic30651.JPG",
+
+research:
+"Image Processing",
+
+cluster:
+"Image Processing",
+
+info:
+"Faculty member of the Department of Computer Applications and associated with the Image Processing research area."
+
+},
+
+
+
+7:{
+
+name:
+"Mrs. R. Swathika",
+
+designation:
+"Assistant Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/03054/profilepic03054.JPG",
+
+research:
+"Speech Recognition, Natural Language Processing",
+
+cluster:
+"NLP",
+
+info:
+"The official faculty page lists Speech Recognition and Natural Language Processing among the research interests."
+
+},
+
+
+
+8:{
+
+name:
+"Mr. Raghavendra Murali",
+
+designation:
+"Assistant Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/30670/profilepic30670.jpg",
+
+research:
+"Networks & Security, Machine Learning",
+
+cluster:
+"Networks & Security",
+
+info:
+"Faculty member of the Department of Computer Applications and associated with Networks & Security research."
+
+},
+
+
+
+9:{
+
+name:
+"Mr. Rahul P",
+
+designation:
+"Assistant Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/30671/profilepic30671.jpg",
+
+research:
+"Deep Learning, Machine Learning, Computer Vision",
+
+cluster:
+"Deep Learning",
+
+info:
+"Faculty member of the Department of Computer Applications and associated with Deep Learning research."
+
+},
+
+
+
+10:{
+
+name:
+"Ms. Tallam Sri Vyshnavi",
+
+designation:
+"Assistant Professor (CA)",
+
+photo:
+"https://vignan.ac.in/Facultyprofiles/uploads/30667/profilepic30667.jpg",
+
+research:
+"Database System, Machine Learning",
+
+cluster:
+"Machine Learning",
+
+info:
+"Faculty member of the Department of Computer Applications and associated with Machine Learning research."
+
+}
+
+};
+
+
+
+/* =========================================
+   SEARCH FACULTY
+========================================= */
+
+
+document
+.getElementById("facultySearch")
+.addEventListener(
+"keyup",
+function(){
+
+let search =
+this.value.toLowerCase();
+
+let cards =
+document.querySelectorAll(
+".faculty-card"
+);
+
+
+cards.forEach(
+function(card){
+
+let text =
+card.innerText.toLowerCase();
+
+
+if(
+text.includes(search)
+){
+
+card.style.display="";
+
+}
+
+else{
+
+card.style.display="none";
+
+}
+
+});
+
+});
+
+
+
+/* =========================================
+   OPEN PROFILE
+========================================= */
+
+
+function showProfile(id){
+
+
+let data =
+faculty[id];
+
+
+document
+.getElementById("modalPhoto")
+.src =
+data.photo;
+
+
+document
+.getElementById("modalName")
+.innerText =
+data.name;
+
+
+document
+.getElementById("modalDesignation")
+.innerText =
+data.designation;
+
+
+document
+.getElementById("modalResearch")
+.innerText =
+data.research;
+
+
+document
+.getElementById("modalCluster")
+.innerText =
+data.cluster;
+
+
+document
+.getElementById("modalInfo")
+.innerText =
+data.info;
+
+
+document
+.getElementById("profileModal")
+.style.display =
+"block";
+
+}
+
+
+
+/* =========================================
+   CLOSE PROFILE
+========================================= */
+
+
+function closeProfile(){
+
+document
+.getElementById("profileModal")
+.style.display =
+"none";
+
+}
+
+
+
+/* =========================================
+   CLOSE ON OUTSIDE CLICK
+========================================= */
+
+
+window.onclick =
+function(event){
+
+let modal =
+document.getElementById(
+"profileModal"
+);
+
+
+if(
+event.target === modal
+){
+
+modal.style.display =
+"none";
+
+}
+
+};
+
+
+</script>
+
+
+</body>
+
+</html>
+```
